@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd \"D:/nosolohombres/CLAUDE.md\")",
+      "Bash(powershell.exe -Command \"Get-Content 'D:\\\\nosolohombres\\\\CLAUDE.md'\")",
+      "Bash(start:*)",
+      "Bash(powershell.exe -Command \"Get-Content 'D:\\\\nosolohombres\\\\.claude\\\\commands\\\\build-web.md'\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem -Force -Recurse 'D:\\\\nosolohombres\\\\.claude' | Select-Object FullName\")",
+      "Bash(powershell.exe -Command \"Get-Content 'D:\\\\nosolohombres\\\\.claude\\\\commads\\\\build-web.md'\")",
+      "Bash(powershell.exe -Command \"Get-Content 'C:\\\\Users\\\\juancho\\\\.claude\\\\projects\\\\D--nosolohombres\\\\memory\\\\MEMORY.md' -ErrorAction SilentlyContinue\")"
+    ]
+  }
+}
